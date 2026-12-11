@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "stormmodels",
+  "version": "${version}",
+  "name": "Storm Models",
+  "description": "Custom player models synchronized without Mojang auth. Works on offline servers.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.stormshard.stormmodels.StormModels"],
+    "client": ["com.stormshard.stormmodels.client.StormModelsClient"],
+    "cpmapi": ["com.stormshard.stormmodels.CpmCompat"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
